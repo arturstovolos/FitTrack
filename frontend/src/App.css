@@ -1,0 +1,484 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #151A21;
+  font-family: Arial, sans-serif;
+  color: #E4E0D6;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+button {
+  padding: 11px 20px;
+  background-color: #3D4A59;
+  color: #E4E0D6;
+  border: 1px solid #536171;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #536171;
+}
+
+h1, h2, h3, h4 {
+  color: #E4E0D6;
+}
+
+p, label {
+  color: #C5CBD3;
+}
+
+header {
+  height: 90px;
+  padding: 0 35px;
+  background-color: #202833;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.Register {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.Register h1 {
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+.Register h1:hover {
+  color: #D6A0B0;
+}
+
+.Layout {
+  display: flex;
+  min-height: calc(100vh - 90px);
+}
+
+aside {
+  width: 230px;
+  flex-shrink: 0;
+  background-color: #202833;
+  padding: 20px 15px;
+}
+
+aside h2 {
+  margin: 10px;
+  font-size: 21px;
+}
+
+aside p {
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+aside p:hover {
+  background-color: #303A47;
+  color: #D6A0B0;
+  transform: translateX(4px);
+}
+
+.Active {
+  background-color: #3D4A59;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+  background-color: #252D38;
+  padding: 30px;
+}
+
+.Home {
+  padding: 20px;
+}
+
+.Home h1 {
+  font-size: 32px;
+}
+
+.Home > p {
+  font-size: 17px;
+  color: #AAB4C0;
+}
+
+.Cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.Card {
+  flex: 1;
+  background-color: #303A47;
+  padding: 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Card:hover {
+  background-color: #3D4A59;
+  transform: translateY(-6px);
+}
+
+.Card h2 {
+  font-size: 20px;
+}
+
+.Exercises, .Workouts, .Results, .Profile {
+  padding: 10px;
+}
+
+.Exercises > h1, .Workouts > h1, .Results > h1, .Profile > h1 {
+  margin-bottom: 25px;
+}
+
+.ExerciseCard, .WorkoutCard, .ClientCard, .ExerciseResultCard, .ProfileCard {
+  background-color: #303A47;
+  border: 1px solid #3D4A59;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px 0;
+  color: #E4E0D6;
+}
+
+.ExerciseCard {
+  width: 450px;
+}
+
+.ExerciseCard p, .WorkoutCard p, .SetResult p, .ProfileCard p {
+  color: #C5CBD3;
+}
+
+.WorkoutCard, .ClientCard {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.WorkoutCard:hover, .ClientCard:hover {
+  background-color: #303A47;
+  transform: none;
+}
+
+.WorkoutCard h3, .ClientCard h3, .ExerciseResultCard h3 {
+  margin-top: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+form label {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+form input, form select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 12px;
+  border: 1px solid #536171;
+  border-radius: 6px;
+  background-color: #202833;
+  color: #E4E0D6;
+  outline: none;
+}
+
+form input:focus, form select:focus {
+  border-color: #D6A0B0;
+}
+
+form button {
+  margin-top: 8px;
+  max-width: 100%;
+}
+
+.AddClient, .CreateWorkout, .Exercises form {
+  width: 550px;
+  max-width: 100%;
+  min-width: 0;
+  background-color: #303A47;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 25px;
+}
+
+.AddClient h2, .CreateWorkout h2, .Exercises form h2 {
+  margin-top: 0;
+}
+
+.Workouts > div > form {
+  width: 550px;
+  max-width: 100%;
+  min-width: 0;
+  background-color: #303A47;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.Workouts h4 {
+  margin-bottom: 5px;
+}
+
+.Workouts form input {
+  margin-bottom: 5px;
+}
+
+.Workouts form button {
+  width: 100%;
+}
+
+.TrainerInfo {
+  color: #AAB4C0;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.Results {
+  color: #E4E0D6;
+}
+
+.ClientResults, .TrainerResults {
+  margin-top: 20px;
+}
+
+.ClientResults h2, .TrainerResults h2 {
+  margin-bottom: 20px;
+}
+
+.ExerciseResultCard {
+  margin: 20px 0;
+}
+
+.SetResult {
+  display: flex;
+  gap: 30px;
+  padding: 10px 15px;
+  margin-top: 10px;
+  background-color: #252D38;
+  border-radius: 7px;
+}
+
+.SetResult:hover, .ExerciseResultCard:hover {
+  background-color: #252D38;
+  transform: none;
+}
+
+.SetResult p {
+  margin: 5px 0;
+}
+
+.ProfileCards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.ProfileCard {
+  margin: 0;
+  padding: 25px;
+}
+
+.ProfileCard h3 {
+  color: #AAB4C0;
+  font-size: 15px;
+}
+
+.ProfileCard p {
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.ProgressSection {
+  margin-top: 45px;
+}
+
+.ProgressSection > h2 {
+  margin-bottom: 25px;
+}
+
+.ExerciseProgress {
+  background-color: #303A47;
+  border: 1px solid #3D4A59;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.ExerciseProgress > h3 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.ChartCard {
+  background-color: #252D38;
+  padding: 18px;
+  border-radius: 9px;
+  margin-top: 18px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.ChartCard h3 {
+  color: #E4E0D6;
+  font-size: 16px;
+  margin: 0 0 15px;
+}
+
+.ProgressChart {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  overflow: visible;
+}
+
+.ProgressChart line {
+  stroke: #536171;
+  stroke-width: 1;
+  opacity: 0.6;
+}
+
+.ProgressChart polyline {
+  fill: none;
+  stroke: #D6A0B0;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ProgressChart circle {
+  fill: #D6A0B0;
+  stroke: #252D38;
+  stroke-width: 2;
+}
+
+.ProgressChart text {
+  fill: #E4E0D6;
+  font-size: 12px;
+  font-family: Arial, sans-serif;
+  font-weight: normal;
+}
+
+.ModalOverlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.Modal {
+  position: relative;
+  width: 450px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: #303A47;
+  padding: 30px;
+  border-radius: 10px;
+  color: #E4E0D6;
+}
+
+.Modal h1 {
+  margin-top: 0;
+}
+
+.RegisterForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.RegisterForm input, .RegisterForm select {
+  padding: 12px;
+  background-color: #252D38;
+  border: 1px solid #536171;
+  border-radius: 6px;
+  color: #E4E0D6;
+  font-size: 15px;
+  outline: none;
+}
+
+.RegisterForm button {
+  padding: 12px;
+  font-size: 15px;
+}
+
+.RegisterForm p {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.RegisterForm p:hover {
+  color: #D6A0B0;
+}
+
+.ModalClose {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 7px 11px;
+}
+
+.Notification {
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  padding: 15px 25px;
+  border-radius: 8px;
+  color: white;
+  z-index: 2000;
+  animation: slideIn 0.3s ease;
+}
+
+.Notification.success {
+  background-color: #278A50;
+}
+
+.Notification.error {
+  background-color: #C43D4B;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
